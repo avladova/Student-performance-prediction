@@ -1,0 +1,26 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter runtime files and checkpoints
+.ipynb_checkpoints/
+.jupyter/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local environment and editor configuration
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+
+# Generated execution artefacts
+executed.ipynb

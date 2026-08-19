@@ -1,0 +1,7 @@
+# Preserve consistent line endings for review and notebook rendering
+*.ipynb text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cff text eol=lf

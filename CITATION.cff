@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated article."
+type: software
+title: "Predictive Analytics of Student Performance: Reproducibility Materials"
+authors:
+  - family-names: Vladova
+    given-names: Alla Yu.
+  - family-names: Borchyk
+    given-names: Katsiaryna M.
+date-released: 2024-10-30
+url: "https://github.com/avladova/Student-performance-prediction"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Vladova
+      given-names: Alla Yu.
+    - family-names: Borchyk
+      given-names: Katsiaryna M.
+  title: "Predictive Analytics of Student Performance: Multi-method and Code"
+  journal: "Journal of Research and Advances in Mathematics Education"
+  volume: 9
+  issue: 4
+  year: 2024
+  doi: 10.23917/jramathedu.v9i4.4643
+  url: "https://doi.org/10.23917/jramathedu.v9i4.4643"
