@@ -1,0 +1,26 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Operating-system and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Generated outputs and local analysis workspaces
+artifacts/
+research_data_profile/
+research_source_texts/
+inventory_web.md
+*.log
+
+# Sensitive or non-reproducible local exports
+*.env
+.env
+reports/private/
+data/private/
